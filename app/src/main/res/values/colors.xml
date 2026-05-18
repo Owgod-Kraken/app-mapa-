@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Colores suaves y minimalistas -->
+    <color name="colorPrimary">#5B86E5</color>
+    <color name="colorPrimaryDark">#4A6FA5</color>
+    <color name="colorAccent">#36D1DC</color>
+    <color name="white">#FFFFFF</color>
+    <color name="background">#F5F5F5</color>
+</resources>
